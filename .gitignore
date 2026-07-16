@@ -16,3 +16,5 @@ site
 
 # mac os
 .DS_Store
+
+code/

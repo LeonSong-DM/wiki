@@ -586,4 +586,3 @@ logger.info("离开上下文")
 - 请求进入时用 `contextualize(request_id=...)`
 - 某个服务对象内部用 `bind(service="payment")`
 
-

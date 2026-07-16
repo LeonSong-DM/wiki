@@ -7,90 +7,99 @@
 # ============================================================================
 
 [project]
-site_name = "Wiki L"
+site_name = "Wiki For Leon"
 site_description = "A new project generated from the default template project."
 site_author = "LeonSong"
 repo_url = "https://github.com/LeonSong-DM"
 repo_name = "wiki-leon"
 
 nav = [
-    {"Home" = ["index.md"]},
+  { "Home" = [
+    "index.md",
+  ] },
 
-    {"Python" = [
-        "python/index.md",
-        
-        {"PythonPro" = [
-            "python/PythonPro/index.md"
-        ]},
+  { "Python" = [
+    "python/index.md",
 
-        {"DataProcess" = [
-           "python/DataProcess/index.md",
-           "python/DataProcess/numpy.md",
-           "python/DataProcess/pandas.md",
-           "python/DataProcess/matplotlib.md"
-        ]},
-
-        {"FastAPI" = [
-            "python/FastAPI/index.md",
-            "python/FastAPI/search.md",
-            "python/FastAPI/param.md"
-        ]},
-
-        {"Asyncio" = [
-            "python/FastAPI/index.md",
-            "python/FastAPI/search.md"
-        ]},
-
-        {"Pydantic" = [
-            "python/Pydantic/index.md"
-        ]},
-
-        {"SQLAlchemy" = [
-            "python/SQLAlchemy/index.md",
-            "python/SQLAlchemy/sqlalchemy_core.md",
-            "python/SQLAlchemy/sqlalchemy_orm.md"
-        ]},
-
-        {"HTTPX" = [
-            "python/HTTPX/index.md"
-        ]},
-
-        {"UV" = [
-            "python/uv/index.md"
-        ]},
-        "python/loguru.md",
+    { "PythonPro" = [
+      "python/PythonPro/index.md",
     ] },
 
-    {"Rust" = ["rust/index.md"]},
+    { "DataProcess" = [
+      "python/DataProcess/index.md",
+      "python/DataProcess/numpy.md",
+      "python/DataProcess/pandas.md",
+      "python/DataProcess/matplotlib.md",
+    ] },
 
-    {"Artificial Intelligence" = [
-        "artificial_intelligence/index.md",
+    { "FastAPI" = [
+      "python/FastAPI/index.md",
+      "python/FastAPI/search.md",
+      "python/FastAPI/param.md",
+    ] },
 
-        {"Machine Learning" = "artificial_intelligence/machine_learning/index.md"},
-        {"Computer Vision" = "artificial_intelligence/computer_vision/index.md"}
-    ]},
+    { "Asyncio" = [
+      "python/FastAPI/index.md",
+      "python/FastAPI/search.md",
+    ] },
 
-    {"Web Development" = [
-        "web_development/index.md",
-        {"JavaScript" = "web_development/javascript/index.md"}
-        ]},
+    { "Pydantic" = [
+      "python/Pydantic/index.md",
+    ] },
 
-    {"DataBase" = ["database/index.md"]},
+    { "SQLAlchemy" = [
+      "python/SQLAlchemy/index.md",
+      "python/SQLAlchemy/sqlalchemy_core.md",
+      "python/SQLAlchemy/sqlalchemy_orm.md",
+    ] },
 
-    {"Computer Basic" =  [
-        "computer_basic/index.md",
+    { "HTTPX" = [
+      "python/HTTPX/index.md",
+    ] },
 
-        {"Operate System" = "computer_basic/operate_system/index.md"},
-        {"Computer Network" = "computer_basic/computer_network/index.md"},
-        {"Data Structure" = "computer_basic/data_structure/index.md"},
-        {"Linux" = [
-            "computer_basic/linux/index.md",
-            "computer_basic/linux/decompression_and_compression.md"
-            ]},
-        
-        ]},
+    { "UV" = [
+      "python/uv/index.md",
+    ] },
+    "python/loguru.md",
+  ] },
 
-    {"Record" = ["record/index.md"]}
+#   { "Rust" = [
+#     "rust/index.md",
+#   ] },
+
+  { "Artificial Intelligence" = [
+    "artificial_intelligence/index.md",
+
+    { "Machine Learning" = "artificial_intelligence/machine_learning/index.md" },
+    { "Computer Vision" = "artificial_intelligence/computer_vision/index.md" },
+  ] },
+
+  { "Web Development" = [
+    "web_development/index.md",
+    { "JavaScript" = "web_development/javascript/index.md" },
+    { "REStful API" = "web_development/RESTfulAPI/RESTfulAPI设计规范.md" },
+  ] },
+
+  { "DataBase" = [
+    "database/index.md",
+  ] },
+
+  { "Computer Basic" = [
+    "computer_basic/index.md",
+
+    { "Operate System" = "computer_basic/operate_system/index.md" },
+    { "Computer Network" = "computer_basic/computer_network/index.md" },
+    { "Data Structure" = "computer_basic/data_structure/index.md" },
+    { "Linux" = [
+      "computer_basic/linux/index.md",
+      "computer_basic/linux/decompression_and_compression.md",
+    ] },
+
+  ] },
+
+  { "Record" = [
+    "record/index.md",
+  ] },
 
 ]
 
@@ -104,24 +113,24 @@ Copyright &copy; 2026 LeonSong  层楼终究误少年,自由早晚乱余生
 favicon = "images/favicon.svg"
 language = "en"
 features = [
-    "announce.dismiss",
-    "content.code.annotate",
-    "content.code.copy",
-    "content.code.select",
-    "content.footnote.tooltips",
-    "content.tabs.link",
-    "content.tooltips",
-    "navigation.tabs",
-    "navigation.footer",
-    "navigation.indexes",
-    "navigation.instant",
-    "navigation.instant.prefetch",
-    "navigation.path",
-    # "navigation.sections",
-    "navigation.top",
-    # "navigation.expand",
-    "navigation.tracking",
-    "search.highlight",
+  "announce.dismiss",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.tabs",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  # "navigation.sections",
+  "navigation.top",
+  # "navigation.expand",
+  "navigation.tracking",
+  "search.highlight",
 ]
 
 logo = "images/logo.svg"
@@ -176,7 +185,7 @@ pygments_lang_class = true
 [project.markdown_extensions.pymdownx.smartsymbols]
 [project.markdown_extensions.pymdownx.superfences]
 custom_fences = [
-  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
 ]
 [project.markdown_extensions.pymdownx.tabbed]
 alternate_style = true
