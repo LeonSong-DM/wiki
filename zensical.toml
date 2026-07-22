@@ -23,6 +23,11 @@ nav = [
 
     { "PythonPro" = [
       "python/PythonPro/index.md",
+      "python/PythonPro/内置函数.md",
+      "python/PythonPro/function_pro.md",
+      "python/PythonPro/loguru.md",
+      "python/PythonPro/number_date_time.md",
+      "python/PythonPro/Pathlib.md",
     ] },
 
     { "DataProcess" = [
@@ -31,6 +36,12 @@ nav = [
       "python/DataProcess/pandas.md",
       "python/DataProcess/matplotlib.md",
     ] },
+
+    {"Log and Print" = [
+        "python/log-and-print/index.md",
+        "python/log-and-print/loguru.md",
+        "python/log-and-print/rich.md"
+    ]},
 
     { "FastAPI" = [
       "python/FastAPI/index.md",
@@ -60,12 +71,7 @@ nav = [
     { "UV" = [
       "python/uv/index.md",
     ] },
-    "python/loguru.md",
   ] },
-
-#   { "Rust" = [
-#     "rust/index.md",
-#   ] },
 
   { "Artificial Intelligence" = [
     "artificial_intelligence/index.md",
