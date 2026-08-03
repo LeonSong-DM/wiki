@@ -5,6 +5,10 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "dotenv>=0.9.9",
+    "langchain==1.2",
+    "langchain-deepseek>=1.1.0",
     "loguru>=0.7.3",
+    "rich>=15.0.0",
     "zensical>=0.0.46",
 ]
