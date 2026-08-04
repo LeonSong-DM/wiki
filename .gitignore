@@ -17,4 +17,5 @@ site
 # mac os
 .DS_Store
 
-code/python_pro
+code/
+.env
