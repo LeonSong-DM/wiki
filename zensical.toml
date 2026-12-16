@@ -7,7 +7,7 @@
 # ============================================================================
 
 [project]
-site_name = "Wiki For Leon"
+site_name = "Yang"
 site_description = "A new project generated from the default template project."
 site_author = "LeonSong"
 repo_url = "https://github.com/LeonSong-DM"
@@ -45,8 +45,7 @@ nav = [
 
     { "FastAPI" = [
       "python/FastAPI/index.md",
-      "python/FastAPI/search.md",
-      "python/FastAPI/param.md",
+      "python/FastAPI/study.md",
     ] },
 
     { "Asyncio" = [
