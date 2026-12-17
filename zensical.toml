@@ -22,24 +22,33 @@ nav = [
   { "Python" = [
     "python/index.md",
 
-    { "PythonPro" = [
-      "python/PythonPro/index.md",
-      "python/PythonPro/内置函数.md",
-      "python/PythonPro/function_pro.md",
-      "python/PythonPro/loguru.md",
-      "python/PythonPro/number_date_time.md",
-      "python/PythonPro/Pathlib.md",
-      "python/PythonPro/01-Type.md",
-      "python/PythonPro/02-Built-in Types.md",
-      "python/PythonPro/03-data-classes.md",
-      "python/PythonPro/04-threading.md",
-      "python/PythonPro/05-context.md",
-      "python/PythonPro/06-dunder-method.md",
-      "python/PythonPro/07-collections.md",
-      "python/PythonPro/08-function.md",
+    { "Advanced Python" = [
+      "python/AdvancePython/index.md",
+      "python/AdvancePython/内置函数.md",
+      "python/AdvancePython/function_pro.md",
+      "python/AdvancePython/loguru.md",
+      "python/AdvancePython/number_date_time.md",
+      "python/AdvancePython/Pathlib.md",
+      "python/AdvancePython/01-Type.md",
+      "python/AdvancePython/02-Built-in Types.md",
+      "python/AdvancePython/03-data-classes.md",
+      "python/AdvancePython/04-threading.md",
+      "python/AdvancePython/05-context.md",
+      "python/AdvancePython/06-dunder-method.md",
+      "python/AdvancePython/07-collections.md",
+      "python/AdvancePython/08-function.md",
     ] },
 
-    { "DataProcess" = [
+    { "Langchain" = [
+      "python/Langchain/index.md",
+      "python/Langchain/1-模型调用.md",
+      "python/Langchain/2-消息对象与提示词模板.md",
+      "python/Langchain/3-工具调用.md",
+      "python/Langchain/4-Agent.md",
+      "python/Langchain/5-中间件.md",
+    ]},
+
+    { "Data Process" = [
       "python/DataProcess/index.md",
       "python/DataProcess/numpy.md",
       "python/DataProcess/pandas.md",
@@ -58,8 +67,6 @@ nav = [
       "python/FastAPI/02-Lifespan.md",
     ] },
 
-    { "Asyncio" = [
-    ] },
 
     { "Pydantic" = [
       "python/Pydantic/index.md",
@@ -79,21 +86,10 @@ nav = [
     { "UV" = [
       "python/uv/index.md",
     ] },
+
   ] },
 
-  { "Artificial Intelligence" = [
-    "artificial_intelligence/index.md",
-   {"MachineLearning" = "artificial_intelligence/machine_learning/index.md"},
 
-   {"Langchain" = [
-        "artificial_intelligence/langchain/index.md", 
-        "artificial_intelligence/langchain/1-模型调用.md",
-        "artificial_intelligence/langchain/2-消息对象与提示词模板.md",
-        "artificial_intelligence/langchain/3-工具调用.md",
-        "artificial_intelligence/langchain/4-Agent.md",
-        "artificial_intelligence/langchain/5-中间件.md",
-    ]}
-  ] },
 
   { "Web Development" = [
     "web_development/index.md",
@@ -120,9 +116,8 @@ nav = [
 
   { "Record" = [
     "record/index.md",
-  ] },
+  ] }, ]
 
-]
 
 #site_url = "https://www.example.com/"
 copyright = """
