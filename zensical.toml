@@ -97,9 +97,6 @@ nav = [
     { "REStful API" = "web_development/RESTfulAPI/RESTfulAPI设计规范.md" },
   ] },
 
-  { "DataBase" = [
-    "database/index.md",
-  ] },
 
   { "Computer Basic" = [
     "computer_basic/index.md",
@@ -112,6 +109,14 @@ nav = [
       "computer_basic/linux/decompression_and_compression.md",
     ] },
 
+  ] },
+
+  { "Linux" = [
+    "linux/index.md",
+  ] },
+
+  { "DataBase" = [
+    "database/index.md",
   ] },
 
   { "Record" = [

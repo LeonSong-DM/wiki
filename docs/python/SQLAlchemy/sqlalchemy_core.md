@@ -2,8 +2,9 @@
 
 !!! abstract "overview"
 
-    读书笔记: SQLAlchemy
-    笔记中有些写法是按照 SQLAlchemy1.0版本(书中采用的版本)，截止2026年06月02日，SQLAlchemy 已经更新到 2.1 版本，部分差异我会在笔记中注明并以新版本用法为准
+    读书笔记: 《SQLAlchemy》
+
+    笔记中有些写法是按照 SQLAlchemy1.0版本 (书中采用的版本)，截止2026年06月02日，SQLAlchemy 已经更新到 2.1 版本，部分差异我会在笔记中注明并以新版本用法为准
 
 ## 一.前言
 
@@ -15,7 +16,6 @@
 
 - SQLAlchemy使用常见的语句和类型确保SQL语句为每种数据库和供应商正确、高效的构建出来
 - 数据在提交到数据库之前得到 “净化” 并正确进行转移，避免SQL注入攻击
-- ...
 
 SQLAlchemy提供两种主要的使用模式——SQL表达式语言（Core）和 ORM：
 
@@ -43,8 +43,10 @@ from sqlalchemy import create_engine
 
 # 连接当前目录下的cookies.db数据库文件，若不存在会自动创建
 engine1 = create_engine("sqlite:///cookies.db")
+
 # 连接在内存中的sqlite数据库（只存在程序运行期间）
 engine2 = create_engine("sqlite:///:memory:")
+
 # 连接指定位置（/home/cookiemonster/cookies.db）的cookies.db数据库文件
 engine3 = create_engine("sqlite:////home/cookiemonster/cookies.db")
 ```
@@ -142,7 +144,9 @@ _表：SQLAlchemy中的通用类型以及其对应关系：_
 
 SQL标准类型是按照SQL规范中定义或广泛认可的规范名称定义的，作用于SQL规范层, 可以从 `sqlalchemy.types` 导入或者直接从 `sqlalchemy` 中导入， 为了与通用类型区分，这些类型采用全大写字母
 
-:o: 相同的SQL标准类型在数据库底层的实现方式可能不同，例如 `BOOLEAN`
+!!! note
+
+    相同的SQL标准类型在数据库底层的实现方式可能不同，例如 `BOOLEAN`
 
 #### 2.1.3 厂商自定义类型
 
@@ -190,8 +194,9 @@ _表：常见的厂商自定义类型：_
 
 用户自定义类型属于拓展侧面，当以上类型无法满足开发需求时，可以自定义新类型，它允许开发者自定义一套从Python程序 -> 数据库层面的转换逻辑，例如我们需要在Python中操作列表， 但写入数据时存储JSON（虽然SQL标准类型已经定义了JSON类型），我们就可以自定义一个 `My_JSON` 类型
 
-> [!NOTE]
-> 这几种类型作用于不同的层面，他们不是完全割裂的，而是起到互相补充的作用
+!!! note
+
+    这几种类型作用于不同的层面，他们不是完全割裂的，而是起到互相补充的作用
 
 ### 2.2 元数据
 
@@ -253,8 +258,9 @@ users = Table(
 )
 ```
 
-> [!NOTE]
-> 设置默认值和更新值时使用的是 `datetime.now` 而不是 `datetime.now()`, 因为 `default` 和 `onupdate` 字段实际应该接收一个函数， 等到执行插入操作时或更新操作时调用这个函数，而不是直接赋值。
+!!! note
+
+    设置默认值和更新值时使用的是 `datetime.now` 而不是 `datetime.now()`, 因为 `default` 和 `onupdate` 字段实际应该接收一个函数， 等到执行插入操作时或更新操作时调用这个函数，而不是直接赋值。
 
 ### 2.4 键和约束
 
@@ -309,9 +315,9 @@ from sqlalchemy import Index
 ...
 ```
 
-> [!NOTE]
-> 索引命名规范
-> `ix_tableName_​columnName`
+!!! note
+
+    索引命名规范：*ix_tableName_​columnName*
 
 建表语句：
 
@@ -486,8 +492,9 @@ logger.info(f"{result2.rowcount} 行受到影响")
 
 ```
 
-> [!IMPORTANT]
-> 需要注意，插入数据中的字典必须拥有与数据表字段名相同的键，批量插入数据时，SQLAlchemy 会根据第一个字典编译插入语句。
+!!! tip
+
+    需要注意，插入数据中的字典必须拥有与数据表字段名相同的键，批量插入数据时，SQLAlchemy 会根据第一个字典编译插入语句。
 
 ### 3.2查询语句
 
@@ -560,11 +567,11 @@ None
 """
 ```
 
-> [!NOTE]
->
-> fetchone() 与 first() 的区别是： first() 只取第一个值就关闭连接，而 fetchone() 是先取一行，后面可能会继续取，游标会随着数据取出向后移动，直到数据为空时关闭游标资源, 返回 None
->
-> 实际开发中，尽量避免使用 fetchone() 方法，因为有可能让数据库连接始终保持打开
+!!! note
+
+    fetchone() 与 first() 的区别是： first() 只取第一个值就关闭连接，而 fetchone() 是先取一行，后面可能会继续取，游标会随着数据取出向后移动，直到数据为空时关闭游标资源, 返回 None。
+
+    实际开发中，尽量避免使用 fetchone() 方法，因为有可能让数据库连接始终保持打开
 
 ```python
 # scalar()
@@ -772,8 +779,9 @@ except Exception as e:
 <=
 ```
 
-> [!NOTE]
-> 利用 `==` 或 `!=` 与 None 比较时，它们会被重载为 `is None` 和 `is not None`
+!!! note
+
+    利用 `==` 或 `!=` 与 None 比较时，它们会被重载为 `is None` 和 `is not None`
 
 #### 3.2.7 通过列对象的实例方法构造查询条件
 
@@ -1064,13 +1072,12 @@ result = conn.execute(text("select * from cookies;")).fetchall()
 
 SQLAlchemy 中的异常类位于 `sqlalchemy.exc` 下，其中最常见的异常类型是 **_AttributeError_** 和 **_IntegrityError_**, 当试图访问表中或查询结果中不存在的列时会触发 **_AttributeError_**， 如果某些操作违反了表约束或列约束，会触发 **_IntegrityError_** 。
 
-> [!NOTE]
->
-> SQLAlchemy对不同的数据库中不同类型错误的封装可能不同，例如违反表或列的约束，在 SQLite 数据库中封装为 **_IntegrityError_**, 但在 MySQL中封装为 **_OperationalError_**
->
-> 官方文档：
->
-> SQLAlchemy 会把底层 DBAPI 的异常包装成对应的 SQLAlchemy 异常；但不同 DBAPI 对同一种数据库错误不保证抛同一种异常
+!!! note
+
+    SQLAlchemy对不同的数据库中不同类型错误的封装可能不同，例如违反表或列的约束，在 SQLite 数据库中封装为 **_IntegrityError_**, 但在 MySQL中封装为 **_OperationalError_**
+
+    官方文档：
+    SQLAlchemy 会把底层 DBAPI 的异常包装成对应的 SQLAlchemy 异常；但不同 DBAPI 对同一种数据库错误不保证抛同一种异常
 
 先保留原始建表逻辑，只插入一条数据：
 
@@ -1127,8 +1134,9 @@ UNIQUE constraint failed: users.username
 """
 ```
 
-> [!NOTE]
-> try-catch 中的代码越少越好，只用它来捕获特定类型并且已知可能发生的错误， 防止它吞并其他意料之外的错误
+!!! note
+
+    try-catch 中的代码越少越好，只用它来捕获特定类型并且已知可能发生的错误， 防止它吞并其他意料之外的错误
 
 ### 4.2 事务
 
@@ -1139,16 +1147,6 @@ UNIQUE constraint failed: users.username
 下面我们复用第三章的表结构进行事务的学习，需要注意的是，我们要为 cookies 表中的 quantity 列添加 CheckConstraint， 库存数量需要大于等于0, 然后插入一些基本信息：
 
 ```python
-# -*- coding: utf-8 -*-
-# @Author: LeonSong
-# @Date:   2026-06-08 14:03
-# @Last Modified by:   LeonSong
-# @Last Modified time: 2026-06-08 15:54
-
-"""
-事务
-"""
-
 from datetime import datetime
 from loguru import logger
 from sqlalchemy import (
