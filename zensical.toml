@@ -7,11 +7,12 @@
 # ============================================================================
 
 [project]
-site_name = "Wiki For Leon"
+site_name = "Yang"
 site_description = "A new project generated from the default template project."
 site_author = "LeonSong"
 repo_url = "https://github.com/LeonSong-DM"
-repo_name = "wiki-leon"
+repo_name = ""
+dev_addr = "0.0.0.0:8000"
 
 nav = [
   { "Home" = [
@@ -28,6 +29,14 @@ nav = [
       "python/PythonPro/loguru.md",
       "python/PythonPro/number_date_time.md",
       "python/PythonPro/Pathlib.md",
+      "python/PythonPro/01-Type.md",
+      "python/PythonPro/02-Built-in Types.md",
+      "python/PythonPro/03-data-classes.md",
+      "python/PythonPro/04-threading.md",
+      "python/PythonPro/05-context.md",
+      "python/PythonPro/06-dunder-method.md",
+      "python/PythonPro/07-collections.md",
+      "python/PythonPro/08-function.md",
     ] },
 
     { "DataProcess" = [
@@ -45,17 +54,16 @@ nav = [
 
     { "FastAPI" = [
       "python/FastAPI/index.md",
-      "python/FastAPI/search.md",
-      "python/FastAPI/param.md",
+      "python/FastAPI/01-Dependencies.md",
+      "python/FastAPI/02-Lifespan.md",
     ] },
 
     { "Asyncio" = [
-      "python/FastAPI/index.md",
-      "python/FastAPI/search.md",
     ] },
 
     { "Pydantic" = [
       "python/Pydantic/index.md",
+      "python/Pydantic/01-Models.md",
     ] },
 
     { "SQLAlchemy" = [
@@ -75,9 +83,16 @@ nav = [
 
   { "Artificial Intelligence" = [
     "artificial_intelligence/index.md",
+   {"MachineLearning" = "artificial_intelligence/machine_learning/index.md"},
 
-    { "Machine Learning" = "artificial_intelligence/machine_learning/index.md" },
-    { "Computer Vision" = "artificial_intelligence/computer_vision/index.md" },
+   {"Langchain" = [
+        "artificial_intelligence/langchain/index.md", 
+        "artificial_intelligence/langchain/1-模型调用.md",
+        "artificial_intelligence/langchain/2-消息对象与提示词模板.md",
+        "artificial_intelligence/langchain/3-工具调用.md",
+        "artificial_intelligence/langchain/4-Agent.md",
+        "artificial_intelligence/langchain/5-中间件.md",
+    ]}
   ] },
 
   { "Web Development" = [
@@ -114,6 +129,7 @@ copyright = """
 Copyright &copy; 2026 LeonSong  层楼终究误少年,自由早晚乱余生
 """
 
+extra_css = ["stylesheets/extra.css"]
 
 [project.theme]
 favicon = "images/favicon.svg"
