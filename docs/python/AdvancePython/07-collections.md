@@ -1,6 +1,6 @@
-# collections 容器数据类型
-
-## Content
+---
+title: Collections
+---
 
 该模块实现了一些专门化的容器，提供了对 Python 内建容器 dict, list, set, tuple 的补充:
 
