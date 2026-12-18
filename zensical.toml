@@ -55,17 +55,19 @@ nav = [
       "python/DataProcess/matplotlib.md",
     ] },
 
-    {"Log and Print" = [
-        "python/log-and-print/index.md",
-        "python/log-and-print/loguru.md",
-        "python/log-and-print/rich.md"
-    ]},
 
     { "FastAPI" = [
       "python/FastAPI/index.md",
       "python/FastAPI/01-Dependencies.md",
       "python/FastAPI/02-Lifespan.md",
     ] },
+
+    { "Python Tools" = [
+      "python/PythonTools/index.md",
+      "python/PythonTools/loguru.md",
+      "python/PythonTools/rich.md",
+
+    ]},
 
 
     { "Pydantic" = [

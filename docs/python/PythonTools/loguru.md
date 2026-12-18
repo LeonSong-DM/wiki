@@ -1,6 +1,13 @@
+---
+title: loguru
+tags:
+    - log
+---
+
 # loguru 日志管理
 
 !!! overview
+
     本文基于 Loguru 官方英文文档整理，面向 Python 开发者，结合常见业务场景讲解 Loguru 的核心能力与推荐用法。
 
 ## 1. Loguru 简介
@@ -24,8 +31,6 @@ pip install loguru
 ```python
 from loguru import logger
 ```
-
-
 
 ## 2. 快速开始
 
@@ -53,8 +58,6 @@ logger.add(sys.stderr, level="INFO")
 logger.debug("这条不会输出")
 logger.info("这条会输出")
 ```
-
-
 
 ## 3. 基本日志输出
 
@@ -92,8 +95,6 @@ logger.info("用户 {user_id} 创建了订单 {order_id}", user_id=user_id, orde
 
 这比手动拼接字符串更清晰，也比提前写好 f-string 更适合日志场景。
 
-
-
 ## 4. 日志写入文件
 
 把日志写入文件，是 Loguru 最常见的用法之一。核心方法就是 `logger.add()`。
@@ -110,7 +111,7 @@ logger.trace("不会输出")
 ```
 
 !!! warning
-    这里的 level 参数代表将指定级别以上的日志信息添加到文件中
+这里的 level 参数代表将指定级别以上的日志信息添加到文件中
 
 ### 4.1 同时输出到控制台和文件
 
@@ -196,15 +197,15 @@ logger.warning("彩色日志输出")
 
 Loguru 默认内置的级别如下:
 
-| 级别 | 数值 |
-| --- | --- |
-| `TRACE` | 5 |
-| `DEBUG` | 10 |
-| `INFO` | 20 |
-| `SUCCESS` | 25 |
-| `WARNING` | 30 |
-| `ERROR` | 40 |
-| `CRITICAL` | 50 |
+| 级别       | 数值 |
+| ---------- | ---- |
+| `TRACE`    | 5    |
+| `DEBUG`    | 10   |
+| `INFO`     | 20   |
+| `SUCCESS`  | 25   |
+| `WARNING`  | 30   |
+| `ERROR`    | 40   |
+| `CRITICAL` | 50   |
 
 ### 6.1 为 sink 设置最低级别
 
@@ -241,8 +242,6 @@ logger.log("AUDIT", "审计日志: 用户修改了权限")
 ```
 
 注意一点: 自定义级别在记录时要用名字，比如 `logger.log("AUDIT", "...")`，而不是只传级别数值。
-
-
 
 ## 7. 日志轮转
 
@@ -292,8 +291,6 @@ logger.info("日志文件名里带时间戳")
 
 这在批处理任务里很方便，可以自然地区分每次执行生成的日志文件。
 
-
-
 ## 8. 日志保留
 
 轮转之后，旧日志怎么清理？这就是 `retention` 的用途。
@@ -334,8 +331,6 @@ logger.add(
 ```
 
 如果没有保留策略，日志长期运行后很容易把磁盘写满。
-
-
 
 ## 9. 日志压缩
 
@@ -446,8 +441,6 @@ logger.remove()
 logger.add("error.log", backtrace=True, diagnose=False, encoding="utf-8")
 ```
 
-
-
 ## 11. 自定义 sink
 
 在 Loguru 里，sink 可以理解为“日志最终流向哪里”。
@@ -513,8 +506,6 @@ async def main():
 
 asyncio.run(main())
 ```
-
-
 
 ## 12. bind 和 context
 
@@ -585,4 +576,3 @@ logger.info("离开上下文")
 
 - 请求进入时用 `contextualize(request_id=...)`
 - 某个服务对象内部用 `bind(service="payment")`
-
